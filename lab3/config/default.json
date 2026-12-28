@@ -1,0 +1,103 @@
+{
+  "tnorm": "min_max",
+  "membership": {
+    "impact": {
+      "low": { "type": "sigmoid", "a": -0.12, "c": 25 },
+      "medium": { "type": "gaussian", "c": 50, "sigma": 18 },
+      "high": { "type": "sigmoid", "a": 0.12, "c": 75 }
+    },
+    "urgency": {
+      "low": { "type": "sigmoid", "a": -1.2, "c": 3 },
+      "medium": { "type": "bell", "a": 2, "b": 2, "c": 5 },
+      "high": { "type": "sigmoid", "a": 1.2, "c": 7 }
+    }
+  },
+  "rules": [
+    {
+      "id": "R1",
+      "text": "IF Impact=Low AND Urgency=Low",
+      "if": {
+        "op": "and",
+        "left": { "var": "impact", "term": "low" },
+        "right": { "var": "urgency", "term": "low" }
+      },
+      "then": 0
+    },
+    {
+      "id": "R2",
+      "text": "IF Impact=Low AND Urgency=Medium",
+      "if": {
+        "op": "and",
+        "left": { "var": "impact", "term": "low" },
+        "right": { "var": "urgency", "term": "medium" }
+      },
+      "then": 25
+    },
+    {
+      "id": "R3",
+      "text": "IF Impact=Medium AND Urgency=Low",
+      "if": {
+        "op": "and",
+        "left": { "var": "impact", "term": "medium" },
+        "right": { "var": "urgency", "term": "low" }
+      },
+      "then": 30
+    },
+    {
+      "id": "R4",
+      "text": "IF Impact=Medium AND Urgency=Medium",
+      "if": {
+        "op": "and",
+        "left": { "var": "impact", "term": "medium" },
+        "right": { "var": "urgency", "term": "medium" }
+      },
+      "then": 50
+    },
+    {
+      "id": "R5",
+      "text": "IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)",
+      "if": {
+        "op": "or",
+        "left": {
+          "op": "and",
+          "left": { "var": "impact", "term": "low" },
+          "right": { "var": "urgency", "term": "high" }
+        },
+        "right": {
+          "op": "and",
+          "left": { "var": "impact", "term": "high" },
+          "right": { "var": "urgency", "term": "low" }
+        }
+      },
+      "then": 57
+    },
+    {
+      "id": "R6",
+      "text": "IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)",
+      "if": {
+        "op": "or",
+        "left": {
+          "op": "and",
+          "left": { "var": "impact", "term": "medium" },
+          "right": { "var": "urgency", "term": "high" }
+        },
+        "right": {
+          "op": "and",
+          "left": { "var": "impact", "term": "high" },
+          "right": { "var": "urgency", "term": "medium" }
+        }
+      },
+      "then": 82
+    },
+    {
+      "id": "R7",
+      "text": "IF Impact=High AND Urgency=High",
+      "if": {
+        "op": "and",
+        "left": { "var": "impact", "term": "high" },
+        "right": { "var": "urgency", "term": "high" }
+      },
+      "then": 100
+    }
+  ]
+}

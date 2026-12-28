@@ -1,0 +1,971 @@
+Инцидент: INC-001
+Impact = 5.000
+Urgency = 2.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.924
+Impact.Medium  = 0.044
+Impact.High    = 0.000
+Urgency.Low    = 0.769
+Urgency.Medium = 0.117
+Urgency.High   = 0.002
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.924142
+  urgency.low = 0.768525
+  AND(0.924142, 0.768525) = 0.768525
+Активация: 0.769 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.924142
+  urgency.medium = 0.117240
+  AND(0.924142, 0.117240) = 0.117240
+Активация: 0.117 (активировано)
+Вклад (WA): 2.995
+Вклад (RMS): 74.874
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.043937
+  urgency.low = 0.768525
+  AND(0.043937, 0.768525) = 0.043937
+Активация: 0.044 (активировано)
+Вклад (WA): 1.347
+Вклад (RMS): 40.406
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.043937
+  urgency.medium = 0.117240
+  AND(0.043937, 0.117240) = 0.043937
+Активация: 0.044 (активировано)
+Вклад (WA): 2.245
+Вклад (RMS): 112.240
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.924142
+  urgency.high = 0.002473
+  AND(0.924142, 0.002473) = 0.002473
+  impact.high = 0.000058
+  urgency.low = 0.768525
+  AND(0.000058, 0.768525) = 0.000058
+  OR(0.002473, 0.000058) = 0.002473
+Активация: 0.002 (активировано)
+Вклад (WA): 0.144
+Вклад (RMS): 8.209
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.043937
+  urgency.high = 0.002473
+  AND(0.043937, 0.002473) = 0.002473
+  impact.high = 0.000058
+  urgency.medium = 0.117240
+  AND(0.000058, 0.117240) = 0.000058
+  OR(0.002473, 0.000058) = 0.002473
+Активация: 0.002 (активировано)
+Вклад (WA): 0.207
+Вклад (RMS): 16.989
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.000058
+  urgency.high = 0.002473
+  AND(0.000058, 0.002473) = 0.000058
+Активация: 0.000 (активировано)
+Вклад (WA): 0.006
+Вклад (RMS): 0.596
+
+Итоговый расчёт:
+Сумма степеней активации = 0.979
+Сумма взвешенных заключений (WA) = 6.795
+Сумма взвешенных квадратов заключений (RMS) = 247.903
+Priority (WA) = 6.944
+Priority (RMS) = 15.916
+
+========================================================================
+
+Инцидент: INC-002
+Impact = 75.000
+Urgency = 4.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.011
+Impact.Medium  = 0.381
+Impact.High    = 0.679
+Urgency.Low    = 0.231
+Urgency.Medium = 0.955
+Urgency.High   = 0.027
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.010987
+  urgency.low = 0.231475
+  AND(0.010987, 0.231475) = 0.010987
+Активация: 0.011 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.010987
+  urgency.medium = 0.955424
+  AND(0.010987, 0.955424) = 0.010987
+Активация: 0.011 (активировано)
+Вклад (WA): 0.175
+Вклад (RMS): 4.369
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.381171
+  urgency.low = 0.231475
+  AND(0.381171, 0.231475) = 0.231475
+Активация: 0.231 (активировано)
+Вклад (WA): 4.418
+Вклад (RMS): 132.535
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.381171
+  urgency.medium = 0.955424
+  AND(0.381171, 0.955424) = 0.381171
+Активация: 0.381 (активировано)
+Вклад (WA): 12.125
+Вклад (RMS): 606.238
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.010987
+  urgency.high = 0.026597
+  AND(0.010987, 0.026597) = 0.010987
+  impact.high = 0.679179
+  urgency.low = 0.231475
+  AND(0.679179, 0.231475) = 0.231475
+  OR(0.010987, 0.231475) = 0.231475
+Активация: 0.231 (активировано)
+Вклад (WA): 8.394
+Вклад (RMS): 478.451
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.381171
+  urgency.high = 0.026597
+  AND(0.381171, 0.026597) = 0.026597
+  impact.high = 0.679179
+  urgency.medium = 0.955424
+  AND(0.679179, 0.955424) = 0.679179
+  OR(0.026597, 0.679179) = 0.679179
+Активация: 0.679 (активировано)
+Вклад (WA): 35.431
+Вклад (RMS): 2905.325
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.679179
+  urgency.high = 0.026597
+  AND(0.679179, 0.026597) = 0.026597
+Активация: 0.027 (активировано)
+Вклад (WA): 1.692
+Вклад (RMS): 169.206
+
+Итоговый расчёт:
+Сумма степеней активации = 1.572
+Сумма взвешенных заключений (WA) = 97.824
+Сумма взвешенных квадратов заключений (RMS) = 6752.953
+Priority (WA) = 62.234
+Priority (RMS) = 65.545
+
+========================================================================
+
+Инцидент: INC-003
+Impact = 29.167
+Urgency = 5.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.521
+Impact.Medium  = 0.512
+Impact.High    = 0.002
+Urgency.Low    = 0.083
+Urgency.Medium = 1.000
+Urgency.High   = 0.083
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.520813
+  urgency.low = 0.083173
+  AND(0.520813, 0.083173) = 0.083173
+Активация: 0.083 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.520813
+  urgency.medium = 0.999936
+  AND(0.520813, 0.999936) = 0.520813
+Активация: 0.521 (активировано)
+Вклад (WA): 9.521
+Вклад (RMS): 238.030
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.511824
+  urgency.low = 0.083173
+  AND(0.511824, 0.083173) = 0.083173
+Активация: 0.083 (активировано)
+Вклад (WA): 1.825
+Вклад (RMS): 54.738
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.511824
+  urgency.medium = 0.999936
+  AND(0.511824, 0.999936) = 0.511824
+Активация: 0.512 (активировано)
+Вклад (WA): 18.714
+Вклад (RMS): 935.686
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.520813
+  urgency.high = 0.083173
+  AND(0.520813, 0.083173) = 0.083173
+  impact.high = 0.002183
+  urgency.low = 0.083173
+  AND(0.002183, 0.083173) = 0.002183
+  OR(0.083173, 0.002183) = 0.083173
+Активация: 0.083 (активировано)
+Вклад (WA): 3.467
+Вклад (RMS): 197.606
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.511824
+  urgency.high = 0.083173
+  AND(0.511824, 0.083173) = 0.083173
+  impact.high = 0.002183
+  urgency.medium = 0.999936
+  AND(0.002183, 0.999936) = 0.002183
+  OR(0.083173, 0.002183) = 0.083173
+Активация: 0.083 (активировано)
+Вклад (WA): 4.987
+Вклад (RMS): 408.957
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.002183
+  urgency.high = 0.083173
+  AND(0.002183, 0.083173) = 0.002183
+Активация: 0.002 (активировано)
+Вклад (WA): 0.160
+Вклад (RMS): 15.962
+
+Итоговый расчёт:
+Сумма степеней активации = 1.368
+Сумма взвешенных заключений (WA) = 52.886
+Сумма взвешенных квадратов заключений (RMS) = 2531.233
+Priority (WA) = 38.673
+Priority (RMS) = 43.023
+
+========================================================================
+
+Инцидент: INC-004
+Impact = 72.000
+Urgency = 6.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.015
+Impact.Medium  = 0.474
+Impact.High    = 0.574
+Urgency.Low    = 0.027
+Urgency.Medium = 1.000
+Urgency.High   = 0.231
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.014774
+  urgency.low = 0.026597
+  AND(0.014774, 0.026597) = 0.014774
+Активация: 0.015 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.014774
+  urgency.medium = 0.999936
+  AND(0.014774, 0.999936) = 0.014774
+Активация: 0.015 (активировано)
+Вклад (WA): 0.271
+Вклад (RMS): 6.777
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.473827
+  urgency.low = 0.026597
+  AND(0.473827, 0.026597) = 0.026597
+Активация: 0.027 (активировано)
+Вклад (WA): 0.586
+Вклад (RMS): 17.569
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.473827
+  urgency.medium = 0.999936
+  AND(0.473827, 0.999936) = 0.473827
+Активация: 0.474 (активировано)
+Вклад (WA): 17.388
+Вклад (RMS): 869.415
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.014774
+  urgency.high = 0.231475
+  AND(0.014774, 0.231475) = 0.014774
+  impact.high = 0.574443
+  urgency.low = 0.026597
+  AND(0.574443, 0.026597) = 0.026597
+  OR(0.014774, 0.026597) = 0.026597
+Активация: 0.027 (активировано)
+Вклад (WA): 1.113
+Вклад (RMS): 63.423
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.473827
+  urgency.high = 0.231475
+  AND(0.473827, 0.231475) = 0.231475
+  impact.high = 0.574443
+  urgency.medium = 0.999936
+  AND(0.574443, 0.999936) = 0.574443
+  OR(0.231475, 0.574443) = 0.574443
+Активация: 0.574 (активировано)
+Вклад (WA): 34.572
+Вклад (RMS): 2834.928
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.574443
+  urgency.high = 0.231475
+  AND(0.574443, 0.231475) = 0.231475
+Активация: 0.231 (активировано)
+Вклад (WA): 16.989
+Вклад (RMS): 1698.917
+
+Итоговый расчёт:
+Сумма степеней активации = 1.362
+Сумма взвешенных заключений (WA) = 96.626
+Сумма взвешенных квадратов заключений (RMS) = 7481.455
+Priority (WA) = 70.919
+Priority (RMS) = 74.101
+
+========================================================================
+
+Инцидент: INC-005
+Impact = 31.111
+Urgency = 8.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.472
+Impact.Medium  = 0.577
+Impact.High    = 0.003
+Urgency.Low    = 0.002
+Urgency.Medium = 0.500
+Urgency.High   = 0.769
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.472254
+  urgency.low = 0.002473
+  AND(0.472254, 0.002473) = 0.002473
+Активация: 0.002 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.472254
+  urgency.medium = 0.500000
+  AND(0.472254, 0.500000) = 0.472254
+Активация: 0.472 (активировано)
+Вклад (WA): 5.819
+Вклад (RMS): 145.472
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.576599
+  urgency.low = 0.002473
+  AND(0.576599, 0.002473) = 0.002473
+Активация: 0.002 (активировано)
+Вклад (WA): 0.037
+Вклад (RMS): 1.097
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.576599
+  urgency.medium = 0.500000
+  AND(0.576599, 0.500000) = 0.500000
+Активация: 0.500 (активировано)
+Вклад (WA): 12.322
+Вклад (RMS): 616.076
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.472254
+  urgency.high = 0.768525
+  AND(0.472254, 0.768525) = 0.472254
+  impact.high = 0.002920
+  urgency.low = 0.002473
+  AND(0.002920, 0.002473) = 0.002473
+  OR(0.472254, 0.002473) = 0.472254
+Активация: 0.472 (активировано)
+Вклад (WA): 13.267
+Вклад (RMS): 756.222
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.576599
+  urgency.high = 0.768525
+  AND(0.576599, 0.768525) = 0.576599
+  impact.high = 0.002920
+  urgency.medium = 0.500000
+  AND(0.002920, 0.500000) = 0.002920
+  OR(0.576599, 0.002920) = 0.576599
+Активация: 0.577 (активировано)
+Вклад (WA): 23.303
+Вклад (RMS): 1910.846
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.002920
+  urgency.high = 0.768525
+  AND(0.002920, 0.768525) = 0.002920
+Активация: 0.003 (активировано)
+Вклад (WA): 0.144
+Вклад (RMS): 14.390
+
+Итоговый расчёт:
+Сумма степеней активации = 2.029
+Сумма взвешенных заключений (WA) = 111.372
+Сумма взвешенных квадратов заключений (RMS) = 6987.983
+Priority (WA) = 54.891
+Priority (RMS) = 58.686
+
+========================================================================
+
+Инцидент: INC-006
+Impact = 100.000
+Urgency = 5.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.001
+Impact.Medium  = 0.021
+Impact.High    = 0.989
+Urgency.Low    = 0.083
+Urgency.Medium = 1.000
+Urgency.High   = 0.083
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.000911
+  urgency.low = 0.083173
+  AND(0.000911, 0.083173) = 0.000911
+Активация: 0.001 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.000911
+  urgency.medium = 0.999936
+  AND(0.000911, 0.999936) = 0.000911
+Активация: 0.001 (активировано)
+Вклад (WA): 0.019
+Вклад (RMS): 0.475
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.021110
+  urgency.low = 0.083173
+  AND(0.021110, 0.083173) = 0.021110
+Активация: 0.021 (активировано)
+Вклад (WA): 0.528
+Вклад (RMS): 15.840
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.021110
+  urgency.medium = 0.999936
+  AND(0.021110, 0.999936) = 0.021110
+Активация: 0.021 (активировано)
+Вклад (WA): 0.880
+Вклад (RMS): 44.000
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.000911
+  urgency.high = 0.083173
+  AND(0.000911, 0.083173) = 0.000911
+  impact.high = 0.989013
+  urgency.low = 0.083173
+  AND(0.989013, 0.083173) = 0.083173
+  OR(0.000911, 0.083173) = 0.083173
+Активация: 0.083 (активировано)
+Вклад (WA): 3.953
+Вклад (RMS): 225.303
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.021110
+  urgency.high = 0.083173
+  AND(0.021110, 0.083173) = 0.021110
+  impact.high = 0.989013
+  urgency.medium = 0.999936
+  AND(0.989013, 0.999936) = 0.989013
+  OR(0.021110, 0.989013) = 0.989013
+Активация: 0.989 (активировано)
+Вклад (WA): 67.616
+Вклад (RMS): 5544.543
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.989013
+  urgency.high = 0.083173
+  AND(0.989013, 0.083173) = 0.083173
+Активация: 0.083 (активировано)
+Вклад (WA): 6.935
+Вклад (RMS): 693.453
+
+Итоговый расчёт:
+Сумма степеней активации = 1.199
+Сумма взвешенных заключений (WA) = 95.869
+Сумма взвешенных квадратов заключений (RMS) = 7824.421
+Priority (WA) = 79.931
+Priority (RMS) = 80.769
+
+========================================================================
+
+Инцидент: INC-007
+Impact = 46.667
+Urgency = 7.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.159
+Impact.Medium  = 0.983
+Impact.High    = 0.029
+Urgency.Low    = 0.008
+Urgency.Medium = 0.955
+Urgency.High   = 0.500
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.158865
+  urgency.low = 0.008163
+  AND(0.158865, 0.008163) = 0.008163
+Активация: 0.008 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.158865
+  urgency.medium = 0.955424
+  AND(0.158865, 0.955424) = 0.158865
+Активация: 0.159 (активировано)
+Вклад (WA): 2.184
+Вклад (RMS): 54.591
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.983003
+  urgency.low = 0.008163
+  AND(0.983003, 0.008163) = 0.008163
+Активация: 0.008 (активировано)
+Вклад (WA): 0.135
+Вклад (RMS): 4.039
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.983003
+  urgency.medium = 0.955424
+  AND(0.983003, 0.955424) = 0.955424
+Активация: 0.955 (активировано)
+Вклад (WA): 26.265
+Вклад (RMS): 1313.267
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.158865
+  urgency.high = 0.500000
+  AND(0.158865, 0.500000) = 0.158865
+  impact.high = 0.029314
+  urgency.low = 0.008163
+  AND(0.029314, 0.008163) = 0.008163
+  OR(0.158865, 0.008163) = 0.158865
+Активация: 0.159 (активировано)
+Вклад (WA): 4.979
+Вклад (RMS): 283.788
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.983003
+  urgency.high = 0.500000
+  AND(0.983003, 0.500000) = 0.500000
+  impact.high = 0.029314
+  urgency.medium = 0.955424
+  AND(0.029314, 0.955424) = 0.029314
+  OR(0.500000, 0.029314) = 0.500000
+Активация: 0.500 (активировано)
+Вклад (WA): 22.542
+Вклад (RMS): 1848.480
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.029314
+  urgency.high = 0.500000
+  AND(0.029314, 0.500000) = 0.029314
+Активация: 0.029 (активировано)
+Вклад (WA): 1.612
+Вклад (RMS): 161.171
+
+Итоговый расчёт:
+Сумма степеней активации = 1.819
+Сумма взвешенных заключений (WA) = 104.974
+Сумма взвешенных квадратов заключений (RMS) = 6666.484
+Priority (WA) = 57.717
+Priority (RMS) = 60.542
+
+========================================================================
+
+Инцидент: INC-008
+Impact = 33.333
+Urgency = 6.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.417
+Impact.Medium  = 0.651
+Impact.High    = 0.004
+Urgency.Low    = 0.027
+Urgency.Medium = 1.000
+Urgency.High   = 0.231
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.417438
+  urgency.low = 0.026597
+  AND(0.417438, 0.026597) = 0.026597
+Активация: 0.027 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.417438
+  urgency.medium = 0.999936
+  AND(0.417438, 0.999936) = 0.417438
+Активация: 0.417 (активировано)
+Вклад (WA): 6.568
+Вклад (RMS): 164.189
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.651364
+  urgency.low = 0.026597
+  AND(0.651364, 0.026597) = 0.026597
+Активация: 0.027 (активировано)
+Вклад (WA): 0.502
+Вклад (RMS): 15.064
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.651364
+  urgency.medium = 0.999936
+  AND(0.651364, 0.999936) = 0.651364
+Активация: 0.651 (активировано)
+Вклад (WA): 20.496
+Вклад (RMS): 1024.791
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.417438
+  urgency.high = 0.231475
+  AND(0.417438, 0.231475) = 0.231475
+  impact.high = 0.004070
+  urgency.low = 0.026597
+  AND(0.004070, 0.026597) = 0.004070
+  OR(0.231475, 0.004070) = 0.231475
+Активация: 0.231 (активировано)
+Вклад (WA): 8.303
+Вклад (RMS): 473.288
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.651364
+  urgency.high = 0.231475
+  AND(0.651364, 0.231475) = 0.231475
+  impact.high = 0.004070
+  urgency.medium = 0.999936
+  AND(0.004070, 0.999936) = 0.004070
+  OR(0.231475, 0.004070) = 0.231475
+Активация: 0.231 (активировано)
+Вклад (WA): 11.945
+Вклад (RMS): 979.499
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.004070
+  urgency.high = 0.231475
+  AND(0.004070, 0.231475) = 0.004070
+Активация: 0.004 (активировано)
+Вклад (WA): 0.256
+Вклад (RMS): 25.613
+
+Итоговый расчёт:
+Сумма степеней активации = 1.589
+Сумма взвешенных заключений (WA) = 76.384
+Сумма взвешенных квадратов заключений (RMS) = 4262.448
+Priority (WA) = 48.070
+Priority (RMS) = 51.792
+
+========================================================================
+
+Инцидент: INC-009
+Impact = 30.000
+Urgency = 9.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.500
+Impact.Medium  = 0.539
+Impact.High    = 0.002
+Urgency.Low    = 0.001
+Urgency.Medium = 0.117
+Urgency.High   = 0.917
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.500000
+  urgency.low = 0.000746
+  AND(0.500000, 0.000746) = 0.000746
+Активация: 0.001 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.500000
+  urgency.medium = 0.117240
+  AND(0.500000, 0.117240) = 0.117240
+Активация: 0.117 (активировано)
+Вклад (WA): 2.294
+Вклад (RMS): 57.342
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.539408
+  urgency.low = 0.000746
+  AND(0.539408, 0.000746) = 0.000746
+Активация: 0.001 (активировано)
+Вклад (WA): 0.018
+Вклад (RMS): 0.525
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.539408
+  urgency.medium = 0.117240
+  AND(0.539408, 0.117240) = 0.117240
+Активация: 0.117 (активировано)
+Вклад (WA): 4.587
+Вклад (RMS): 229.369
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.500000
+  urgency.high = 0.916827
+  AND(0.500000, 0.916827) = 0.500000
+  impact.high = 0.002473
+  urgency.low = 0.000746
+  AND(0.002473, 0.000746) = 0.000746
+  OR(0.500000, 0.000746) = 0.500000
+Активация: 0.500 (активировано)
+Вклад (WA): 22.303
+Вклад (RMS): 1271.274
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.539408
+  urgency.high = 0.916827
+  AND(0.539408, 0.916827) = 0.539408
+  impact.high = 0.002473
+  urgency.medium = 0.117240
+  AND(0.002473, 0.117240) = 0.002473
+  OR(0.539408, 0.002473) = 0.539408
+Активация: 0.539 (активировано)
+Вклад (WA): 34.614
+Вклад (RMS): 2838.339
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.002473
+  urgency.high = 0.916827
+  AND(0.002473, 0.916827) = 0.002473
+Активация: 0.002 (активировано)
+Вклад (WA): 0.193
+Вклад (RMS): 19.350
+
+Итоговый расчёт:
+Сумма степеней активации = 1.278
+Сумма взвешенных заключений (WA) = 81.794
+Сумма взвешенных квадратов заключений (RMS) = 5643.248
+Priority (WA) = 64.009
+Priority (RMS) = 66.454
+
+========================================================================
+
+Инцидент: INC-010
+Impact = 100.000
+Urgency = 10.000
+Операции: минимум / максимум
+
+Фаззификация:
+Impact.Low     = 0.001
+Impact.Medium  = 0.021
+Impact.High    = 0.989
+Urgency.Low    = 0.000
+Urgency.Medium = 0.029
+Urgency.High   = 0.973
+
+Правила:
+R1: IF Impact=Low AND Urgency=Low
+THEN Priority=0.000
+  impact.low = 0.000911
+  urgency.low = 0.000225
+  AND(0.000911, 0.000225) = 0.000225
+Активация: 0.000 (активировано)
+Вклад (WA): 0.000
+Вклад (RMS): 0.000
+
+R2: IF Impact=Low AND Urgency=Medium
+THEN Priority=25.000
+  impact.low = 0.000911
+  urgency.medium = 0.028561
+  AND(0.000911, 0.028561) = 0.000911
+Активация: 0.001 (активировано)
+Вклад (WA): 0.022
+Вклад (RMS): 0.555
+
+R3: IF Impact=Medium AND Urgency=Low
+THEN Priority=30.000
+  impact.medium = 0.021110
+  urgency.low = 0.000225
+  AND(0.021110, 0.000225) = 0.000225
+Активация: 0.000 (активировано)
+Вклад (WA): 0.007
+Вклад (RMS): 0.197
+
+R4: IF Impact=Medium AND Urgency=Medium
+THEN Priority=50.000
+  impact.medium = 0.021110
+  urgency.medium = 0.028561
+  AND(0.021110, 0.028561) = 0.021110
+Активация: 0.021 (активировано)
+Вклад (WA): 1.029
+Вклад (RMS): 51.470
+
+R5: IF (Impact=Low AND Urgency=High) OR (Impact=High AND Urgency=Low)
+THEN Priority=57.000
+  impact.low = 0.000911
+  urgency.high = 0.973403
+  AND(0.000911, 0.973403) = 0.000911
+  impact.high = 0.989013
+  urgency.low = 0.000225
+  AND(0.989013, 0.000225) = 0.000225
+  OR(0.000911, 0.000225) = 0.000911
+Активация: 0.001 (активировано)
+Вклад (WA): 0.051
+Вклад (RMS): 2.887
+
+R6: IF (Impact=Medium AND Urgency=High) OR (Impact=High AND Urgency=Medium)
+THEN Priority=82.000
+  impact.medium = 0.021110
+  urgency.high = 0.973403
+  AND(0.021110, 0.973403) = 0.021110
+  impact.high = 0.989013
+  urgency.medium = 0.028561
+  AND(0.989013, 0.028561) = 0.028561
+  OR(0.021110, 0.028561) = 0.028561
+Активация: 0.029 (активировано)
+Вклад (WA): 2.284
+Вклад (RMS): 187.300
+
+R7: IF Impact=High AND Urgency=High
+THEN Priority=100.000
+  impact.high = 0.989013
+  urgency.high = 0.973403
+  AND(0.989013, 0.973403) = 0.973403
+Активация: 0.973 (активировано)
+Вклад (WA): 94.934
+Вклад (RMS): 9493.411
+
+Итоговый расчёт:
+Сумма степеней активации = 1.025
+Сумма взвешенных заключений (WA) = 100.819
+Сумма взвешенных квадратов заключений (RMS) = 9982.583
+Priority (WA) = 98.327
+Priority (RMS) = 98.670
+
+========================================================================
+
+Сводная таблица по Priority (WA):
+ID      Impact  Urgency  Priority_WA  Priority_RMS
+------  ------  -------  -----------  ------------
+INC-010  100.000   10.000       98.327        98.670
+INC-006  100.000    5.000       79.931        80.769
+INC-004  72.000    6.000       70.919        74.101
+INC-009  30.000    9.000       64.009        66.454
+INC-002  75.000    4.000       62.234        65.545
+INC-007  46.667    7.000       57.717        60.542
+INC-005  31.111    8.000       54.891        58.686
+INC-008  33.333    6.000       48.070        51.792
+INC-003  29.167    5.000       38.673        43.023
+INC-001   5.000    2.000        6.944        15.916
+
+Сортировка выполнена по убыванию выбранного приоритета; при равенстве сохраняется порядок поступления.
+
+Сводная таблица по Priority (RMS):
+ID      Impact  Urgency  Priority_WA  Priority_RMS
+------  ------  -------  -----------  ------------
+INC-010  100.000   10.000       98.327        98.670
+INC-006  100.000    5.000       79.931        80.769
+INC-004  72.000    6.000       70.919        74.101
+INC-009  30.000    9.000       64.009        66.454
+INC-002  75.000    4.000       62.234        65.545
+INC-007  46.667    7.000       57.717        60.542
+INC-005  31.111    8.000       54.891        58.686
+INC-008  33.333    6.000       48.070        51.792
+INC-003  29.167    5.000       38.673        43.023
+INC-001   5.000    2.000        6.944        15.916
+
+Сортировка выполнена по убыванию выбранного приоритета; при равенстве сохраняется порядок поступления.

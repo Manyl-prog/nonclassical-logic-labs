@@ -1,0 +1,14 @@
+{
+  "incidents": [
+    { "id": "INC-001", "impact": 5.0, "urgency": 2.0 },
+    { "id": "INC-002", "impact": 75.0, "urgency": 4.0 },
+    { "id": "INC-003", "impact": 29.167, "urgency": 5.0 },
+    { "id": "INC-004", "impact": 72.0, "urgency": 6.0 },
+    { "id": "INC-005", "impact": 31.111, "urgency": 8.0 },
+    { "id": "INC-006", "impact": 100.0, "urgency": 5.0 },
+    { "id": "INC-007", "impact": 46.667, "urgency": 7.0 },
+    { "id": "INC-008", "impact": 33.333, "urgency": 6.0 },
+    { "id": "INC-009", "impact": 30.0, "urgency": 9.0 },
+    { "id": "INC-010", "impact": 100.0, "urgency": 10.0 }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "comment": "Исходные оценки N_total, N_affected и Urgency, из которых получены impact во входном файле incidents.json.",
+  "incidents": [
+    {
+      "id": "INC-001",
+      "service": "внутренний информационный портал",
+      "n_total": 800,
+      "n_affected": 40,
+      "urgency": 2,
+      "impact": 5.0
+    },
+    {
+      "id": "INC-002",
+      "service": "печать в одном подразделении",
+      "n_total": 60,
+      "n_affected": 45,
+      "urgency": 4,
+      "impact": 75.0
+    },
+    {
+      "id": "INC-003",
+      "service": "система аналитических отчётов",
+      "n_total": 120,
+      "n_affected": 35,
+      "urgency": 5,
+      "impact": 29.167
+    },
+    {
+      "id": "INC-004",
+      "service": "CRM",
+      "n_total": 250,
+      "n_affected": 180,
+      "urgency": 6,
+      "impact": 72.0
+    },
+    {
+      "id": "INC-005",
+      "service": "VPN для удалённых сотрудников",
+      "n_total": 90,
+      "n_affected": 28,
+      "urgency": 8,
+      "impact": 31.111
+    },
+    {
+      "id": "INC-006",
+      "service": "кадровый портал",
+      "n_total": 500,
+      "n_affected": 500,
+      "urgency": 5,
+      "impact": 100.0
+    },
+    {
+      "id": "INC-007",
+      "service": "модуль ERP",
+      "n_total": 150,
+      "n_affected": 70,
+      "urgency": 7,
+      "impact": 46.667
+    },
+    {
+      "id": "INC-008",
+      "service": "корпоративная почта",
+      "n_total": 600,
+      "n_affected": 200,
+      "urgency": 6,
+      "impact": 33.333
+    },
+    {
+      "id": "INC-009",
+      "service": "система аутентификации",
+      "n_total": 700,
+      "n_affected": 210,
+      "urgency": 9,
+      "impact": 30.0
+    },
+    {
+      "id": "INC-010",
+      "service": "критически важный сервис организации",
+      "n_total": 400,
+      "n_affected": 400,
+      "urgency": 10,
+      "impact": 100.0
+    }
+  ]
+}

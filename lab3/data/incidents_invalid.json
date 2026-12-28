@@ -1,0 +1,9 @@
+{
+  "incidents": [
+    { "id": "BAD-001", "impact": 30 },
+    { "id": "BAD-002", "impact": "high", "urgency": 5 },
+    { "id": "BAD-003", "impact": 140, "urgency": 5 },
+    { "id": "BAD-004", "impact": 20, "urgency": 11 },
+    { "id": "BAD-005", "impact": null, "urgency": 3 }
+  ]
+}
